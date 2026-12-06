@@ -216,6 +216,7 @@ Workflow registries
 
 ETL & Data orchestration
 ------------------------
+* [Cloud Data Status MCP](https://github.com/theluckystrike/cloud-data-status-mcp) - Open-source Model Context Protocol server for assessing upstream data pipeline risk and live operational status across cloud data platforms with zero API keys.
 * [DataLad](https://datalad.org) - git and git-annex based data version control system with lightweight provenance capture/re-execution support.
 * [DVC](https://dvc.org) - Data version control system for ML project with lightweight pipeline support.
 * [lakeFS](https://github.com/treeverse/lakeFS) - Repeatable, atomic and versioned data lake on top of object storage.
