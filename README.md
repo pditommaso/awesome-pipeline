@@ -6,6 +6,7 @@ A curated list of awesome pipeline toolkits inspired by [Awesome Sysadmin](https
 Pipeline frameworks & libraries
 --------------------------------
 
+* [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Zero-dependency single-binary Rust CLI & 37-tool MCP server for deterministic agentic build/CI pipelines: AST mapping, atomic symbol edits, 80-99% log compression (`ap sieve`), SQLite recall, and verification gates.
 * [ActionChain](http://docs.stackstorm.com/actionchain.html) - A workflow system for simple linear success/failure workflows.
 * [Adage](https://github.com/diana-hep/adage) - Small package to describe workflows that are not completely known at definition time.
 * [AiiDA](https://github.com/aiidateam/aiida-core) - workflow manager with a strong focus on provenance, performance and extensibility.
