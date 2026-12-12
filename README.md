@@ -271,6 +271,7 @@ Build automation tools
 * [Just](https://github.com/casey/just) - Command and recipe runner similar to Make, built in Rust.
 * [Make](https://www.gnu.org/software/make/) - The GNU Make build system.
 * [Prodmodel](https://github.com/prodmodel/prodmodel) - Build system for data science pipelines.
+* [RepoDoctor](https://github.com/Feynman-13/repo-doctor) - Open-source CLI and GitHub Action that scores repository health across documentation, automation, testing, dependencies, security, activity and hygiene, with HTML/Markdown/JSON/SARIF reports and CI thresholds.
 * [Scons](http://www.scons.org/) - Python library focused on C/C++ builds.
 * [Shake](https://github.com/ndmitchell/shake) - Define robust build systems akin to GNU Make using Haskell.
 
