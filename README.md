@@ -149,6 +149,7 @@ Pipeline frameworks & libraries
 * [WorldMake](http://worldmake.org/) - Easy Collaborative Reproducible Computing.
 * [Zenaton](https://zenaton.com) - Workflow engine for orchestrating jobs, data and events across your applications and third party services.
 * [ZenML](https://zenml.io) - Extensible open-source MLOps framework to create reproducible pipelines for data scientists.
+* [ztxexp](https://github.com/ztxtech/ztxexp) - Python experiment grid runner that skips successful configurations on rerun and compares local metrics in pandas, with optional MLflow and W&B tracking.
 
 Workflow platforms
 --------------------
