@@ -120,6 +120,7 @@ Pipeline frameworks & libraries
 * [Ruigi](https://github.com/kirillseva/ruigi) - Pipeline tool for R, inspired by Luigi.
 * [Rhylthyme](https://github.com/rhylthyme) - Language and runner for real-time scheduling and logistics.
 * [Sake](http://tonyfischetti.github.io/sake/) - Self-documenting build automation tool.
+* [SciForge](https://github.com/shobhitvats/sciforge) - Local-first reproducible scientific workbench supporting Nextflow DSL2, 16 domain engines, and RO-Crate provenance.
 * [SciLuigi](https://github.com/pharmbio/sciluigi) - Helper library for writing flexible scientific workflows in Luigi.
 * [SciPipe](http://scipipe.org) - Library for writing Scientific Workflows in Go.
 * [Signac](https://signac.io) - Lightweight, but scalable framework for file-driven workflows to be run locally and on HPC systems.
