@@ -89,7 +89,7 @@ Pipeline frameworks & libraries
 * [nFlow](https://github.com/NitorCreations/nFlow) - Embeddable JVM-based workflow engine with high availability, fault tolerance, and support for multiple databases. Additional libraries are provided for visualization and REST API.
 * [NiPype](https://github.com/nipy/nipype) - Workflows and interfaces for neuroimaging packages.
 * [OpenGE](https://github.com/adaptivegenome/openge) - Accelerated framework for manipulating and interpreting high-throughput sequencing data.
-* [Pachyderm](https://www.pachyderm.io/) - Distributed and reproducible data pipelining and data management, built on the container ecosystem.
+* [Pachyderm](https://github.com/pachyderm/pachyderm) - Distributed and reproducible data pipelining and data management, built on the container ecosystem.
 * [Parsl](https://parsl-project.org/) - Productive parallel programming, for creating parallel programs composed of Python functions and external components.
 * [pdChemChain](https://github.com/EBjerrum/pdchemchain) - Build pandas dataframe processing pipelines interactively in notebooks and save for command line resusage. Generally applicable but currently focuses on chemistry (RDKit).
 * [PipeFunc](https://github.com/pipefunc/pipefunc) - Lightweight function pipeline (DAG) creation in pure Python for scientific workflows.
