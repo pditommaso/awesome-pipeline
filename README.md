@@ -184,6 +184,7 @@ Workflow platforms
 * [Polyaxon](https://github.com/polyaxon/polyaxon) - A platform for machine learning experimentation workflow.
 * [Reana](https://github.com/reanahub/reana) - Platform for reusable research data analyses developed by CERN.
 * [Sushi](https://github.com/uzh/sushi) - Supporting User for SHell script Integration.
+* [Synapse](https://github.com/synapseclouddev/synapse) - Self-hosted distributed platform that runs YAML workflows of shell, Docker and WebAssembly jobs on your own machines.
 * [Taverna](http://www.taverna.org.uk) - Domain independent workflow system.
 * [Temporal](https://www.temporal.io/) - Highly scalable developer oriented _Workflow as Code_ engine.
 * [Velda](https://velda.io) - Workflow compute layer that lets any job start instantly, scale across clouds, and avoid dependency drift by design.
